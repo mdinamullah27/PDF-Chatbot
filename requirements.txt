@@ -1,0 +1,8 @@
+streamlit
+pdf2image
+easyocr
+numpy
+scikit-learn
+Pillow
+groq
+python-dotenv
